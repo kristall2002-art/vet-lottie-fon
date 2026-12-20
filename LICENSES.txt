@@ -1,0 +1,35 @@
+Анимации anim/*.json — LottieFiles, Lottie Simple License (FL 9.13.21), https://lottiefiles.com/page/license
+lottie_svg.min.js — lottie-web 5.12.2, MIT License, Copyright (c) 2015 Bodymovin
+three.min.js — three.js r134, MIT License; vanta.birds.min.js — Vanta.js 0.5.24, MIT License
+Шрифты — SIL Open Font License 1.1
+
+01 Cat playing animation — Abdul Latif — https://lottiefiles.com/animations/cat-playing-animation-1cwXJbHzz7
+02 Running Cat — Priyanshu Rijhwani — https://lottiefiles.com/animations/running-cat-animation-C9wVG1ULSw
+03 Cute Doggie — XAV — https://lottiefiles.com/animations/cute-doggie-SqP9Oa2ylD
+04 Puppy sleeping — Tushar — https://lottiefiles.com/animations/puppy-sleeping-0qpIdTCIgB
+05 Dog waiting — El grito Producciones — https://lottiefiles.com/animations/dog-waiting-PHoJ4cVFop
+06 dog3 — Radhikakpor — https://lottiefiles.com/animations/dog3-HsvxjtXLbz
+07 cute puppy on white background — Alexander Rozhkov Rozhkov — https://lottiefiles.com/animations/cute-puppy-on-white-background-1oQL5ySh2b
+08 Dog Simple Idle — Peter  — https://lottiefiles.com/animations/dog-simple-idle-HAXm4S6x4l
+09 dog — MA CHENGXIE — https://lottiefiles.com/animations/dog-7Sg7PTVmBD
+10 lovely dog — Cirnoc — https://lottiefiles.com/animations/lovely-dog-KFqPPDesOA
+11 Balloon Pup — Amanda  — https://lottiefiles.com/animations/balloon-pup-RbmVuGPADe
+12 Pet love — LifeSigner — https://lottiefiles.com/animations/pet-love-0WGM651XKb
+13 Animation For Veterinarian — Aexr Graphics — https://lottiefiles.com/animations/animation-for-veterinarian-P1TKIFeh67
+14 paws animation — Laveesha Kumra — https://lottiefiles.com/animations/paws-animation-9A8sis8NIX
+15 Paw Prints — Brian Howard — https://lottiefiles.com/animations/paw-prints-oJpe7SKaYK
+16 paws — Lucia Sepulveda — https://lottiefiles.com/animations/paws-eKFSueixMj
+17 Butterfly Lottie Animation — SM Rony — https://lottiefiles.com/animations/butterfly-lottie-animation-b6IeEGLFLF
+18 butterfly rotated — GSta — https://lottiefiles.com/animations/butterfly-rotated-FdjTHyg0Zm
+19 butterfly 2 — GSta — https://lottiefiles.com/animations/butterfly-2-zJ3jLFNlQK
+20 Butterfly hearts — Jacques Mauriac — https://lottiefiles.com/animations/butterfly-hearts-Sp5SrlzKk4
+21 Bird — Summer kc — https://lottiefiles.com/animations/bird-7Knr7jNt6C
+22 Bird — Oyinloluwa Adedoyin — https://lottiefiles.com/animations/bird-kjTkQU2t0O
+23 Flying Bird — gomotion — https://lottiefiles.com/animations/flying-bird-U8fyA0kiBn
+24 Parrot — Karthick sri — https://lottiefiles.com/animations/parrot-yexui1sCXF
+25 chibi parrot — Al Emon Shafin — https://lottiefiles.com/animations/chibi-parrot-gpxXl5yssH
+26 bird example Lottie — ping hong — https://lottiefiles.com/animations/bird-example-lottie-uifuf7Jin5
+27 Rabbit — Rakesh Suwal — https://lottiefiles.com/animations/rabbit-t0EZk36GNe
+28 Baby Rabbit — Bashir Ahmad — https://lottiefiles.com/animations/baby-rabbit-7uSgpNiQyJ
+29 Turtle — Jeffrey Christopher — https://lottiefiles.com/animations/turtle-EGKlKm2BZO
+30 Run Hamster... run — vik4graphic — https://lottiefiles.com/animations/run-hamster-run-3WZMIUDZ6L
